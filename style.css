@@ -1,0 +1,919 @@
+* {
+    box-sizing: border-box;
+
+
+    margin: 0;
+
+
+    padding: 0;
+}
+
+
+
+
+body {
+
+
+    font-family: Arial, sans-serif;
+
+
+    background-color: #f1f5f9;
+
+
+    color: #172033;
+
+
+}
+
+
+
+
+/* HEADER */
+
+
+header {
+
+
+    background-color: #102a43;
+
+
+    color: white;
+
+
+    padding: 35px 20px;
+
+
+    text-align: center;
+
+
+}
+
+
+
+
+.header-content h1 {
+
+
+    font-size: 42px;
+
+
+    margin-bottom: 10px;
+
+
+}
+
+
+
+
+.header-content p {
+
+
+    font-size: 18px;
+
+
+}
+
+
+
+
+/* MAIN */
+
+
+main {
+
+
+    width: 90%;
+
+
+    max-width: 1200px;
+
+
+    margin: auto;
+
+
+}
+
+
+
+
+/* INTRO */
+
+
+.intro {
+
+
+    text-align: center;
+
+
+    padding: 40px 20px 25px;
+
+
+}
+
+
+
+
+.intro h2 {
+
+
+    font-size: 30px;
+
+
+    margin-bottom: 15px;
+
+
+}
+
+
+
+
+.intro p {
+
+
+    font-size: 17px;
+
+
+    margin-bottom: 10px;
+
+
+}
+
+
+
+
+.update-text {
+
+
+    color: #16803c;
+
+
+    font-weight: bold;
+
+
+}
+
+
+
+
+/* CITY AVERAGE */
+
+
+.city-average {
+
+
+    background-color: white;
+
+
+    text-align: center;
+
+
+    padding: 30px;
+
+
+    margin: 20px 0 40px;
+
+
+    border-radius: 15px;
+
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+
+
+}
+
+
+
+
+.city-average h2 {
+
+
+    margin-bottom: 10px;
+
+
+}
+
+
+
+
+.average-number {
+
+
+    font-size: 55px;
+
+
+    font-weight: bold;
+
+
+    margin: 10px;
+
+
+}
+
+
+
+
+.average-number small {
+
+
+    font-size: 22px;
+
+
+    font-weight: normal;
+
+
+}
+
+
+
+
+#cityStatus {
+
+
+    font-weight: bold;
+
+
+    color: #16803c;
+
+
+}
+
+
+
+
+/* BOROUGH SECTION */
+
+
+.borough-section h2 {
+
+
+    text-align: center;
+
+
+    margin-bottom: 25px;
+
+
+    font-size: 30px;
+
+
+}
+
+
+
+
+.borough-container {
+
+
+    display: grid;
+
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+
+    gap: 20px;
+
+
+}
+
+
+
+
+/* BOROUGH CARDS */
+
+
+.borough-card {
+
+
+    background-color: white;
+
+
+    padding: 25px;
+
+
+    border-radius: 15px;
+
+
+    text-align: center;
+
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+
+
+    transition: transform 0.2s;
+
+
+}
+
+
+
+
+.borough-card:hover {
+
+
+    transform: translateY(-7px);
+
+
+}
+
+
+
+
+.borough-icon {
+
+
+    font-size: 45px;
+
+
+    margin-bottom: 10px;
+
+
+}
+
+
+
+
+.borough-card h3 {
+
+
+    font-size: 24px;
+
+
+    margin-bottom: 15px;
+
+
+}
+
+
+
+
+.co2-number {
+
+
+    font-size: 40px;
+
+
+    font-weight: bold;
+
+
+    margin-bottom: 10px;
+
+
+}
+
+
+
+
+.co2-number small {
+
+
+    font-size: 18px;
+
+
+    font-weight: normal;
+
+
+}
+
+
+
+
+/* STATUS */
+
+
+.status {
+
+
+    display: inline-block;
+
+
+    padding: 6px 15px;
+
+
+    border-radius: 20px;
+
+
+    color: white;
+
+
+    font-weight: bold;
+
+
+    margin-bottom: 15px;
+
+
+}
+
+
+
+
+.moderate {
+
+
+    background-color: #e0a800;
+
+
+}
+
+
+
+
+.high {
+
+
+    background-color: #d9534f;
+
+
+}
+
+
+
+
+.borough-card p {
+
+
+    line-height: 1.5;
+
+
+    margin-bottom: 20px;
+
+
+}
+
+
+
+
+/* BUTTON */
+
+
+button {
+
+
+    border: none;
+
+
+    background-color: #16803c;
+
+
+    color: white;
+
+
+    padding: 12px 18px;
+
+
+    border-radius: 8px;
+
+
+    font-size: 15px;
+
+
+    cursor: pointer;
+
+
+}
+
+
+
+
+button:hover {
+
+
+    background-color: #0e612d;
+
+
+}
+
+
+
+
+/* ABOUT SECTION */
+
+
+.about-section {
+
+
+    margin-top: 50px;
+
+
+}
+
+
+
+
+.about-section > h2 {
+
+
+    text-align: center;
+
+
+    font-size: 30px;
+
+
+    margin-bottom: 25px;
+
+
+}
+
+
+
+
+.about-content {
+
+
+    display: grid;
+
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+
+    gap: 20px;
+
+
+}
+
+
+
+
+.about-box {
+
+
+    background-color: white;
+
+
+    padding: 30px;
+
+
+    border-radius: 15px;
+
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+
+
+}
+
+
+
+
+.about-box h3 {
+
+
+    font-size: 21px;
+
+
+    margin-bottom: 15px;
+
+
+    color: #102a43;
+
+
+}
+
+
+
+
+.about-box p {
+
+
+    line-height: 1.7;
+
+
+    font-size: 16px;
+
+
+}
+
+
+
+
+/* INFORMATION */
+
+
+.info-section {
+
+
+    background-color: white;
+
+
+    padding: 35px;
+
+
+    margin-top: 45px;
+
+
+    border-radius: 15px;
+
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+
+
+}
+
+
+
+
+.info-section h2 {
+
+
+    margin-bottom: 15px;
+
+
+}
+
+
+
+
+.info-section p {
+
+
+    line-height: 1.7;
+
+
+}
+
+
+
+
+/* HELP SECTION */
+
+
+.help-section {
+
+
+    margin: 45px 0;
+
+
+}
+
+
+
+
+.help-section h2 {
+
+
+    text-align: center;
+
+
+    font-size: 30px;
+
+
+    margin-bottom: 25px;
+
+
+}
+
+
+
+
+.tips {
+
+
+    display: grid;
+
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+
+    gap: 20px;
+
+
+}
+
+
+
+
+.tip {
+
+
+    background-color: white;
+
+
+    padding: 25px;
+
+
+    border-radius: 15px;
+
+
+    text-align: center;
+
+
+    font-size: 30px;
+
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.08);
+
+
+}
+
+
+
+
+.tip h3 {
+
+
+    font-size: 19px;
+
+
+    margin: 15px 0 10px;
+
+
+}
+
+
+
+
+.tip p {
+
+
+    font-size: 15px;
+
+
+    line-height: 1.5;
+
+
+}
+
+
+
+
+/* LAST UPDATED */
+
+
+.last-updated {
+
+
+    text-align: center;
+
+
+    padding: 20px;
+
+
+    margin-bottom: 30px;
+
+
+    color: #52606d;
+
+
+}
+
+
+
+
+/* FOOTER */
+
+
+footer {
+
+
+    background-color: #102a43;
+
+
+    color: white;
+
+
+    text-align: center;
+
+
+    padding: 25px;
+
+
+    margin-top: 30px;
+
+
+}
+
+
+
+
+footer p {
+
+
+    margin: 5px;
+
+
+}
+
+
+
+
+/* TABLET */
+
+
+@media (max-width: 900px) {
+
+
+    .borough-container {
+
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+
+    }
+
+
+
+
+    .tips {
+
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+
+    }
+
+
+
+
+    .about-content {
+
+
+        grid-template-columns: 1fr;
+
+
+    }
+
+
+}
+
+
+
+
+/* PHONE */
+
+
+@media (max-width: 600px) {
+
+
+    .header-content h1 {
+
+
+        font-size: 30px;
+
+
+    }
+
+
+
+
+    .header-content p {
+
+
+        font-size: 15px;
+
+
+    }
+
+
+
+
+    .borough-container {
+
+
+        grid-template-columns: 1fr;
+
+
+    }
+
+
+
+
+    .tips {
+
+
+        grid-template-columns: 1fr;
+
+
+    }
+
+
+
+
+    .average-number {
+
+
+        font-size: 45px;
+
+
+    }
+
+
+
+
+    main {
+
+
+        width: 94%;
+
+
+    }
+
+
+}
+

@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>NYC CO₂ Tracker</title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+    <header>
+
+
+        <div class="header-content">
+
+
+            <h1>🌎 NYC CO₂ Tracker</h1>
+
+
+            <p>
+                Tracking carbon dioxide levels across New York City's boroughs
+            </p>
+
+
+        </div>
+
+
+    </header>
+
+
+
+
+    <!-- Main -->
+    <main>
+
+
+        <!-- Introduction -->
+        <section class="intro">
+
+
+            <h2>New York City Air Monitor</h2>
+
+
+            <p>
+                Explore the current CO₂ levels in the Bronx, Manhattan,
+                Brooklyn, and Queens.
+            </p>
+
+
+            <p class="update-text">
+                🔄 Data updates automatically
+            </p>
+
+
+        </section>
+
+
+
+
+        <!-- NYC Average -->
+        <section class="city-average">
+
+
+            <h2>NYC Average CO₂</h2>
+
+
+            <div class="average-number">
+
+
+                <span id="cityAverage">432</span>
+
+
+                <small>ppm</small>
+
+
+            </div>
+
+
+            <p id="cityStatus">
+                Moderate CO₂ level
+            </p>
+
+
+        </section>
+
+
+
+
+        <!-- Boroughs -->
+        <section class="borough-section">
+
+
+            <h2>CO₂ Levels by Borough</h2>
+
+
+            <div class="borough-container">
+
+
+
+
+                <!-- Bronx -->
+                <div class="borough-card">
+
+
+                    <div class="borough-icon">
+                        🏙️
+                    </div>
+
+
+                    <h3>The Bronx</h3>
+
+
+                    <div class="co2-number">
+
+
+                        <span id="bronx">425</span>
+
+
+                        <small>ppm</small>
+
+
+                    </div>
+
+
+                    <div class="status moderate">
+                        Moderate
+                    </div>
+
+
+                    <p>
+                        The Bronx currently has a CO₂ level
+                        around 425 ppm.
+                    </p>
+
+
+                    <button onclick="showTips('Bronx')">
+                        How Can I Help?
+                    </button>
+
+
+                </div>
+
+
+
+
+                <!-- Manhattan -->
+                <div class="borough-card">
+
+
+                    <div class="borough-icon">
+                        🏢
+                    </div>
+
+
+                    <h3>Manhattan</h3>
+
+
+                    <div class="co2-number">
+
+
+                        <span id="manhattan">445</span>
+
+
+                        <small>ppm</small>
+
+
+                    </div>
+
+
+                    <div class="status high">
+                        Higher
+                    </div>
+
+
+                    <p>
+                        Manhattan currently ranges
+                        from 430–460 ppm.
+                    </p>
+
+
+                    <button onclick="showTips('Manhattan')">
+                        How Can I Help?
+                    </button>
+
+
+                </div>
+
+
+
+
+                <!-- Brooklyn -->
+                <div class="borough-card">
+
+
+                    <div class="borough-icon">
+                        🌉
+                    </div>
+
+
+                    <h3>Brooklyn</h3>
+
+
+                    <div class="co2-number">
+
+
+                        <span id="brooklyn">429</span>
+
+
+                        <small>ppm</small>
+
+
+                    </div>
+
+
+                    <div class="status moderate">
+                        Moderate
+                    </div>
+
+
+                    <p>
+                        Brooklyn currently ranges
+                        from 428–430 ppm.
+                    </p>
+
+
+                    <button onclick="showTips('Brooklyn')">
+                        How Can I Help?
+                    </button>
+
+
+                </div>
+
+
+
+
+                <!-- Queens -->
+                <div class="borough-card">
+
+
+                    <div class="borough-icon">
+                        🏘️
+                    </div>
+
+
+                    <h3>Queens</h3>
+
+
+                    <div class="co2-number">
+
+
+                        <span id="queens">428</span>
+
+
+                        <small>ppm</small>
+
+
+                    </div>
+
+
+                    <div class="status moderate">
+                        Moderate
+                    </div>
+
+
+                    <p>
+                        Queens currently has a CO₂ level
+                        around 428 ppm.
+                    </p>
+
+
+                    <button onclick="showTips('Queens')">
+                        How Can I Help?
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section">
+
+
+            <h2>About This Website</h2>
+
+
+            <div class="about-content">
+
+
+                <div class="about-box">
+
+
+                    <h3>🔎 How Does It Work?</h3>
+
+
+                    <p>
+                        NYC CO₂ Tracker is a website designed to show
+                        CO₂ levels across the four boroughs of New York City.
+                        The website displays a CO₂ value in parts per million,
+                        also called ppm, for the Bronx, Manhattan, Brooklyn,
+                        and Queens.
+                    </p>
+
+
+                </div>
+
+
+
+
+                <div class="about-box">
+
+
+                    <h3>📊 What Does the Data Show?</h3>
+
+
+                    <p>
+                        Each borough has a CO₂ level displayed on its card.
+                        The tracker also calculates an estimated NYC average
+                        using the values from all four boroughs. The numbers
+                        on this prototype update automatically to demonstrate
+                        how a live tracking system could work.
+                    </p>
+
+
+                </div>
+
+
+
+
+                <div class="about-box">
+
+
+                    <h3>🎯 What Is the Goal?</h3>
+
+
+                    <p>
+                        The goal of this website is to make information about
+                        CO₂ easier to understand and help people become more
+                        aware of environmental conditions in their community.
+                        It also encourages people to learn about ways they
+                        can help reduce emissions.
+                    </p>
+
+
+                </div>
+
+
+
+
+                <div class="about-box">
+
+
+                    <h3>🌱 Why Does It Matter?</h3>
+
+
+                    <p>
+                        CO₂ is an important greenhouse gas. Activities such
+                        as transportation, electricity use, and burning
+                        fossil fuels can release CO₂. By understanding
+                        environmental data, people can make more informed
+                        choices about how they can help reduce emissions.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+        <!-- CO2 Information -->
+        <section class="info-section">
+
+
+            <h2>What Does CO₂ Mean?</h2>
+
+
+            <p>
+                Carbon dioxide, or CO₂, is a gas found naturally in
+                Earth's atmosphere. Human activities such as driving
+                cars, using electricity, and burning fossil fuels
+                can increase the amount of CO₂ released into the
+                atmosphere.
+            </p>
+
+
+        </section>
+
+
+
+
+        <!-- Ways to Help -->
+        <section class="help-section">
+
+
+            <h2>🌱 Ways You Can Help</h2>
+
+
+            <div class="tips">
+
+
+
+
+                <div class="tip">
+
+
+                    🚇
+
+
+                    <h3>
+                        Use Public Transportation
+                    </h3>
+
+
+                    <p>
+                        Taking buses and trains can reduce the
+                        number of cars on the road.
+                    </p>
+
+
+                </div>
+
+
+
+
+                <div class="tip">
+
+
+                    🚲
+
+
+                    <h3>
+                        Walk or Bike
+                    </h3>
+
+
+                    <p>
+                        Walking or biking creates no direct
+                        vehicle CO₂ emissions.
+                    </p>
+
+
+                </div>
+
+
+
+
+                <div class="tip">
+
+
+                    💡
+
+
+                    <h3>
+                        Save Electricity
+                    </h3>
+
+
+                    <p>
+                        Turn off lights and electronics when
+                        you are not using them.
+                    </p>
+
+
+                </div>
+
+
+
+
+                <div class="tip">
+
+
+                    🌳
+
+
+                    <h3>
+                        Protect Green Spaces
+                    </h3>
+
+
+                    <p>
+                        Trees and plants help remove carbon
+                        dioxide from the atmosphere.
+                    </p>
+
+
+                </div>
+
+
+
+
+            </div>
+
+
+        </section>
+
+
+
+
+        <!-- Last Updated -->
+        <section class="last-updated">
+
+
+            <p>
+
+
+                Last updated:
+
+
+                <strong id="lastUpdated">
+                    Loading...
+                </strong>
+
+
+            </p>
+
+
+        </section>
+
+
+    </main>
+
+
+
+
+    <!-- Footer -->
+    <footer>
+
+
+        <p>
+            NYC CO₂ Tracker © 2026
+        </p>
+
+
+        <p>
+            Created as a Summer Intensive Project
+        </p>
+
+
+    </footer>
+
+
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+
+</body>
+
+
+</html>
+
